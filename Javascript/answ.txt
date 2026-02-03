@@ -1,0 +1,36 @@
+8:37:38---->start time -- section-44
+87.true
+88.start
+89.True
+90.CharAt
+alt+shift+downarrow key
+91.FALSE
+92.DATE
+93.True
+94.Object.Keys()
+97.true
+98.B.JSON.PARSE(JSON.SRINGIFY())
+99.FALSE
+100.Events
+101.true
+102.Then()
+103.False -doubt
+104.ASYNC
+105.True
+106.GET
+107.True
+108.Import
+109.True
+110.GetElementBYID()
+111.True
+112.PARENTNODE
+113.True
+114.AppendChild()
+115.TRUE
+116.ADDEVENTLISTENER
+117.TRUE
+118.Click
+10:17:47---->end time
+
+11/12/2025---->11:01:22
+13/23/2025--->16:17:23

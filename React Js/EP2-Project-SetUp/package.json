@@ -1,0 +1,33 @@
+{
+  "name": "ep-2-project-setup",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module", //module declare pana than we can use import and export statements in js
+  "scripts": {
+    "dev": "vite", //start dev server
+    "build": "vite build", //build project for production
+    "lint": "eslint .", //run eslint on current directory error ilma easy ah irukum recommend panum
+    "preview": "vite preview" //preview production build
+  },
+  "dependencies": { //dependencies will go to production build
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": { //dependencies only for development purpose not go to priduction build
+    "@eslint/js": "^9.9.0",
+    "@types/react": "^18.3.3", //typescript use panna type checking ku use agum
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "eslint": "^9.9.0",
+    "eslint-plugin-react": "^7.35.0",
+    "eslint-plugin-react-hooks": "^5.1.0-rc.0",
+    "eslint-plugin-react-refresh": "^0.4.9",
+    "globals": "^15.9.0",
+    "vite": "^5.4.1"
+  }
+}
+
+
+//application create panra library elam inths dev dependencies la irukum
+
+//readme.md for documentationpurpose for the application
